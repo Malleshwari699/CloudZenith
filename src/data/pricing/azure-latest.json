@@ -1,24 +1,21 @@
 {
   "provider": "azure",
-  "lastUpdated": "2026-12-07T19:00:38.938Z",
+  "lastUpdated": "2026-12-15T01:20:21.154Z",
   "regions": {
     "eastus": {
       "displayName": "East US",
       "instanceFamilies": {
         "general_purpose": {
-          "perVCpuHour": 0.0587,
-          "perGiBHour": 0.0147,
-          "itemCount": 651
+          "perVCpuHour": 0.048,
+          "perGiBHour": 0.006
         },
         "compute_optimized": {
-          "perVCpuHour": 0.0913,
-          "perGiBHour": 0.0457,
-          "itemCount": 178
+          "perVCpuHour": 0.042,
+          "perGiBHour": 0.0053
         },
         "memory_optimized": {
-          "perVCpuHour": 0.0736,
-          "perGiBHour": 0.0092,
-          "itemCount": 611
+          "perVCpuHour": 0.038,
+          "perGiBHour": 0.0048
         }
       },
       "discounts": {
@@ -31,19 +28,16 @@
       "displayName": "West Europe",
       "instanceFamilies": {
         "general_purpose": {
-          "perVCpuHour": 0.0698,
-          "perGiBHour": 0.0175,
-          "itemCount": 585
+          "perVCpuHour": 0.048,
+          "perGiBHour": 0.006
         },
         "compute_optimized": {
-          "perVCpuHour": 0.117,
-          "perGiBHour": 0.0585,
-          "itemCount": 177
+          "perVCpuHour": 0.042,
+          "perGiBHour": 0.0053
         },
         "memory_optimized": {
-          "perVCpuHour": 0.0885,
-          "perGiBHour": 0.0111,
-          "itemCount": 608
+          "perVCpuHour": 0.038,
+          "perGiBHour": 0.0048
         }
       },
       "discounts": {
@@ -56,19 +50,16 @@
       "displayName": "Southeast Asia",
       "instanceFamilies": {
         "general_purpose": {
-          "perVCpuHour": 0.0699,
-          "perGiBHour": 0.0175,
-          "itemCount": 501
+          "perVCpuHour": 0.048,
+          "perGiBHour": 0.006
         },
         "compute_optimized": {
-          "perVCpuHour": 0.1211,
-          "perGiBHour": 0.0605,
-          "itemCount": 177
+          "perVCpuHour": 0.042,
+          "perGiBHour": 0.0053
         },
         "memory_optimized": {
-          "perVCpuHour": 0.087,
-          "perGiBHour": 0.0109,
-          "itemCount": 548
+          "perVCpuHour": 0.038,
+          "perGiBHour": 0.0048
         }
       },
       "discounts": {
@@ -106,19 +97,16 @@
       "displayName": "North Europe",
       "instanceFamilies": {
         "general_purpose": {
-          "perVCpuHour": 0.0669,
-          "perGiBHour": 0.0167,
-          "itemCount": 607
+          "perVCpuHour": 0.048,
+          "perGiBHour": 0.006
         },
         "compute_optimized": {
-          "perVCpuHour": 0.105,
-          "perGiBHour": 0.0525,
-          "itemCount": 177
+          "perVCpuHour": 0.042,
+          "perGiBHour": 0.0053
         },
         "memory_optimized": {
-          "perVCpuHour": 0.0843,
-          "perGiBHour": 0.0105,
-          "itemCount": 612
+          "perVCpuHour": 0.038,
+          "perGiBHour": 0.0048
         }
       },
       "discounts": {
@@ -131,19 +119,16 @@
       "displayName": "Japan East",
       "instanceFamilies": {
         "general_purpose": {
-          "perVCpuHour": 0.0734,
-          "perGiBHour": 0.0184,
-          "itemCount": 505
+          "perVCpuHour": 0.048,
+          "perGiBHour": 0.006
         },
         "compute_optimized": {
-          "perVCpuHour": 0.1238,
-          "perGiBHour": 0.0619,
-          "itemCount": 177
+          "perVCpuHour": 0.042,
+          "perGiBHour": 0.0053
         },
         "memory_optimized": {
-          "perVCpuHour": 0.088,
-          "perGiBHour": 0.011,
-          "itemCount": 548
+          "perVCpuHour": 0.038,
+          "perGiBHour": 0.0048
         }
       },
       "discounts": {
