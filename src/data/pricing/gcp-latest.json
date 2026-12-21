@@ -1,6 +1,6 @@
 {
   "provider": "gcp",
-  "lastUpdated": "2026-12-15T01:21:21.791Z",
+  "lastUpdated": "2026-12-21T14:52:52.323Z",
   "regions": {
     "us-central1": {
       "displayName": "Iowa (us-central1)",
