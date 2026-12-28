@@ -1,20 +1,20 @@
 {
-  "lastUpdated": "2026-12-21T14:52:18.209Z",
+  "lastUpdated": "2026-12-28T16:12:37.005Z",
   "source": "api",
   "providers": {
     "aws": {
       "status": "success",
-      "timestamp": "2026-12-21T14:52:18.209Z",
+      "timestamp": "2026-12-28T16:12:37.005Z",
       "regionsUpdated": 6
     },
     "azure": {
       "status": "success",
-      "timestamp": "2026-12-21T14:52:46.106Z",
+      "timestamp": "2026-12-28T16:13:02.626Z",
       "regionsUpdated": 6
     },
     "gcp": {
       "status": "success",
-      "timestamp": "2026-12-21T14:52:52.323Z",
+      "timestamp": "2026-12-28T16:13:28.699Z",
       "regionsUpdated": 6
     }
   }
